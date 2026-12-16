@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrono Atlas — Time-Repair Spot the Difference</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #10131f radial-gradient(1200px 700px at 50% 30%, #232a45 0%, #10131f 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { position: relative; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px #3a4266; border-radius: 10px; overflow: hidden; }
+  canvas { display: block; width: min(1280px, 100vw); height: auto; cursor: crosshair; background: #171b2e; }
+  #fallback { color: #e8e2cf; padding: 24px; max-width: 640px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Chrono Atlas spot the difference game"></canvas>
+  <noscript><div id="fallback">Chrono Atlas needs JavaScript: twelve places, two eras each, 120 differences to repair.</div></noscript>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
